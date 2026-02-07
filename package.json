@@ -1,0 +1,25 @@
+{
+  "name": "hide",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "type": "module",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "deploy": "zip -r function.zip src/ node_modules/ package.json",
+    "local": "node src/index.js"
+  },
+  "keywords": [
+    "aws",
+    "lambda",
+    "serverless"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "AWS Lambda function project",
+  "dependencies": {
+    "mongodb": "^6.3.0"
+  }
+}
